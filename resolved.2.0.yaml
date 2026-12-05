@@ -945,6 +945,7 @@ paths:
                 description: Example request given any tax year
                 value:
                   $ref: ./examples/createAmendQuarterlyPeriodType/request.json
+        required: true
       responses:
         "204":
           description: Success(No Content)
