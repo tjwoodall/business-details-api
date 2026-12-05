@@ -815,6 +815,7 @@ paths:
         - User-Restricted:
             - write:self-assessment
       requestBody:
+        required: true
         content:
           application/json:
             schema:
@@ -1424,6 +1425,7 @@ paths:
       tags:
         - Accounting Type
       requestBody:
+        required: true
         content:
           application/json:
             schema:
@@ -2013,6 +2015,7 @@ paths:
       tags:
         - Periods of Account
       requestBody:
+        required: true
         content:
           application/json:
             schema:
